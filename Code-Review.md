@@ -1,7 +1,7 @@
 Motivations for Code Review 
 
-* To improve the code,
-* To find defects,
+* To improve the code base by maintaining norms, consistent style, and ensuring readability,
+* To find bugs and ensure high quality code,
 * To transfer knowledge about the code, and to find alternative solutions.
 
 Best Practices 
@@ -19,3 +19,8 @@ Code Reviewer
 * Integrate code review into your daily/weekly routine 
 * Give feedback in a timely manner 
 * Try to review frequently and not in a one massive review session 
+
+
+Checklist 
+
+- [x] 
