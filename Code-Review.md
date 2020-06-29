@@ -21,6 +21,21 @@ Code Reviewer
 * Try to review frequently and not in a one massive review session 
 
 
-Checklist 
+Code Author Checklist 
 
-- [x] Update footer to bg color `white-ter` to match header
+- [x] Have you checked through the code using a diffing tool?
+- [x] Is the code change small, incremental, and coherent? 
+- [x] Does your PR have a description for the code change?
+- [x] Have you tested the code change?
+
+
+Code Reviewer Checklist 
+- [x] Do I have a structured schedule to do code reviews? 
+- [x] How can I provide feedback in a timely manner?
+- [x] Am I addressing the core issues in my feedback?
+- [x] Is my feedback helpful and constructive?
+- [x] If I reject a change, am I explaining why and how the change can be approved ?
+
+
+ 
+
