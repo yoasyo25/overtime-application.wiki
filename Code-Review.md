@@ -23,4 +23,4 @@ Code Reviewer
 
 Checklist 
 
-- [x] 
+- [x] Update footer to bg color `white-ter` to match header
